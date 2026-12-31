@@ -1,6 +1,30 @@
-403c624f7b840d6d6b6f35382e792e0dc376833911e4b6797ea3608680636d4e31ba22401460ada61a40dc8075218ba9810c0faa4c685338c2fb52a004aac40d
+b0022c99896195c7fdd152ac62db51bef68f92c860a546dcd73827740666daac5630e14869259d1e2a8cd3f957641bae9369eb4caba34c88e5852a90591fdb0c
 {
- "version": "1.17.4",
- "notes": {},
- "files": {}
+ "version": "1.17.5",
+ "notes": {
+  "uk": "Пропорції 4:3 на веб-сторінці, більша картинка в пошуку, напис REC на кнопці запису, розділ «Ліцензія» більше не закривається сам.",
+  "en": "Correct 4:3 proportions on the web page, a larger search picture, REC on the record button, the License section no longer closes by itself."
+ },
+ "files": {
+  "hackrf-fpv-scanner_arm64": {
+   "name": "hackrf-fpv-scanner_1.17.5_arm64.deb",
+   "size": 5376020,
+   "sha256": "24c8cbfc240ce2a4bd811afe42173f92cd037548c97e5432d60448c0baf94855"
+  },
+  "hackrf-fpv-scanner_amd64": {
+   "name": "hackrf-fpv-scanner_1.17.5_amd64.deb",
+   "size": 5789780,
+   "sha256": "d5ed4c0a47eed24c18a5b73e34e729662ce7900a188c6216db4c1e98e4475180"
+  },
+  "hackrf-fpv-scanner-server_arm64": {
+   "name": "hackrf-fpv-scanner-server_1.17.5_arm64.deb",
+   "size": 5356620,
+   "sha256": "0643ba8a463b624f2c1548dd4a0be00113b53ec286a8620315293fe76a0f948b"
+  },
+  "hackrf-fpv-scanner-server_amd64": {
+   "name": "hackrf-fpv-scanner-server_1.17.5_amd64.deb",
+   "size": 5769846,
+   "sha256": "7031d9af0872584fbccfd456be667ed66834b46b477d3ad2b832a807602d8568"
+  }
+ }
 }
